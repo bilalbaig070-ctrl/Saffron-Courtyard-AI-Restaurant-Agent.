@@ -1,7 +1,0 @@
-Included media:
-- demo/Restaurant_Agent_Demo.mp4 (demo recording; retained unchanged)
-- screenshots/01_Chat_Menu_Answer.png (latest menu answer)
-- screenshots/06_Successful_Demo_Order.png (latest successful simulated order)
-- screenshots/07_Successful_Reservation_REDACTED.png (latest successful reservation; guest details redacted)
-- screenshots/04_Complaint_Form.png and 05_Cancel_Order_Form.png (form screenshots)
-- screenshots/02_Food_Order_Form.png and 03_Table_Reservation_Form.png (form screenshots)
