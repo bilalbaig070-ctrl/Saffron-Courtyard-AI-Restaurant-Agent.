@@ -47,3 +47,9 @@ See `demo/Restaurant_Agent_Demo.mp4` and `screenshots/`. Use fictional customer 
 - Do not commit `.env`, API keys, Streamlit secrets, or real customer information.
 - The included sample order uses fictional customer details (`Demo Customer`, `demo@example.com`). The application appends new order, reservation and complaint records to the matching CSV files.
 - Demo/testing mode is for classroom simulation only and does not send an order to a restaurant.
+
+## Demo Video
+
+Watch the project demonstration:
+
+[Watch Demo Video](https://drive.google.com/file/d/1gZzw6YlprNxMYCgwxXP3QGWUcuQI9nJg/view?usp=drivesdk)
