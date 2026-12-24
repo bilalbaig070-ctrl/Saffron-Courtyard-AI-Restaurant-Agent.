@@ -1,0 +1,2 @@
+order_id,name,email,address,items,quantity,total,status,created_at
+ORD-DEMO-0001,Demo Customer,demo@example.com,"Demo Address, Clifton",Vegetable spring rolls (6) x2,2,1200,confirmed,2026-12-24T18:00:00+05:00
